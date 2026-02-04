@@ -1,0 +1,17 @@
+# Jarvis AI Assistant (Self Hosted LLM + Pinecone)
+
+## Features
+
+- Self-hosted LLaMA (Ollama)
+- RAG Architecture
+- Pinecone Vector DB
+- FastAPI Backend
+- Chatbot UI
+
+## Run
+
+1. Install Ollama
+2. ollama run llama3
+3. pip install -r requirements.txt
+4. uvicorn main:app --reload
+5. Open frontend/index.html
